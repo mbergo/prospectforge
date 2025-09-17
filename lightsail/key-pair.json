@@ -1,0 +1,29 @@
+{
+    "keyPair": {
+        "name": "prospectforge-key",
+        "arn": "arn:aws:lightsail:us-east-1:989496898512:KeyPair/4e468344-2188-4023-b616-bde8a1d207e5",
+        "supportCode": "913826030646/prospectforge-key",
+        "createdAt": "2025-09-17T18:24:44.188000-03:00",
+        "location": {
+            "availabilityZone": "all",
+            "regionName": "us-east-1"
+        },
+        "resourceType": "KeyPair"
+    },
+    "publicKeyBase64": "ssh-rsa ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC31pPRiMhjOU1YvbrSRu3kCVbNT7VlHQ6F7EFcaLXb83NYaODr0ZTiGRNCY7LvAeImAEQSdivUXbJUGN7imOINeh9YPAsSvkKw9NasoU8ZGDlJfaj+kgNGHG+HoOPy0hgNKaJxie3AZ8AgXPa+Cj9UneshxHBo3S7GvgJwEgyGFk5LJsKbcKHvt8ocWdq1S7boMb17ZvQTf4DGtVsRu4zbHMAdQZV0zQdGfeBJCXKGf7gLw8U1cFmxiN3eV1YLvUOtCyFJgWtgPlIne+5HnJq3boDOfWpNTJFVXhziRmydTBhs9Noo79tvAqxJYLa3ZSAj0/Ja5HCmjydWJXU5cOv5 ",
+    "privateKeyBase64": "-----BEGIN RSA PRIVATE KEY-----\nMIIEpQIBAAKCAQEAt9aT0YjIYzlNWL260kbt5AlWzU+1ZR0OhexBXGi12/NzWGjg\n69GU4hkTQmOy7wHiJgBEEnYr1F2yVBje4pjiDXofWDwLEr5CsPTWrKFPGRg5SX2o\n/pIDRhxvh6Dj8tIYDSmicYntwGfAIFz2vgo/VJ3rIcRwaN0uxr4CcBIMhhZOSybC\nm3Ch77fKHFnatUu26DG9e2b0E3+AxrVbEbuM2xzAHUGVdM0HRn3gSQlyhn+4C8PF\nNXBZsYjd3ldWC71DrQshSYFrYD5SJ3vuR5yat26Azn1qTUyRVV4c4kZsnUwYbPTa\nKO/bbwKsSWC2t2UgI9PyWuRwpo8nViV1OXDr+QIDAQABAoIBAQCCp/yy5RYWfzlb\noqzOmh6k/YY1sTrovDgAMqNZfAoUYvhNk2yX7YJ1FwE7JASeHaaO/41h2Z7Y9iax\n4mM2hRXUIkF4wmPUVGitv7V7R8IhwbelZavgEgJFqBwUNuMLRwpVAIw1SaQyJQrF\ndYzgEARmrT3Z5/VEcj62fYDaCdngyXEczWt2PxmbttZeNg1wv7eUbs2Qn/KolOaa\nQeQAV5X9oVJUAXfLv4JCIjCxfC1cFCW12779/dpub/j0k9ljsEUv5IMRrvM4oxbI\n63zQJajtfSp0QMBu8jwCD8fYfDoITN9p9v3+vpsZJoWqMCYuro1aFWQ4H+STEZZg\nQ1TAs4KpAoGBAOBfEyFF1ID3+6eZXVfq3E6rCYayJAg+TGYaIBwQNjk/HTgyAXnW\nNd43InDRA2R3pHsdW277FSqkcm74HWWlq2qurhYm4Z+v8XNGjBj8g9lGsGa6G3k/\nrdhtzNOQCPt1TWBulApMMOUf74mOn0czQ+8WtXQn+jnBRFhmzjw7PknfAoGBANHA\nxmhik+V2O2Ry5C0Dabjr8ZqtLcEDzGhRRzMDFX/9WZG3f+4rq24gbP8hEdWDHSNa\nJW7Uh5zGWZEMpqoKGVFNt/d1OzjVaJt+5+jAcrMnsrmi4VxZ0Ke2ARyaYdWwZMXf\nUplf9TiYCGcWOULDCN2M1bBvuUinamRuZDiQZ7UnAoGABVSc6rxy+QFrPCcbnZwZ\n0dCkcEvJKVz5ia9zNdd4wlFqi0w81r0tGHNs4QtGLlvdT4N6CZ/zd8jiYxqH8ENI\nWEeAIUyZLacLcHarm2hcZYwVYstnHbFSmwK4zAnu/LJjvTfDUp9OxhLFKRp3VES2\nh3adpv3QJxEdY5BFtA6gQzcCgYEAkP5YaNoT8F+9iJ9fGbqtP3ZiShECetVcXJQq\nypmMKDCC1Rbq6UHovDTQA8Dhah27a6+qBqYFpJr8WSdMomhevfQign3YVV44dJzS\nRPObljqP8oEklclEUlqfBB24GZZY4uuQVpOdmOSHknMrW/okS7pKES/5/b407n3c\n67ju56sCgYEAo6PKpVsqeEZ+45GiqZVr2DcNL1NdzlMd21mcgaeZvNY9OR9Hi9p3\nJtqnQpYFAY1xvIwKa0smagjvldo2QIAqyvHIm/dI/E7l4PMwT0Du0NfaCqJ7/73+\nq3VCiD/JOiQc8r1Okj4yWD+2W03nS9mafNL5O/0/IPGtwgppsExNY0A=\n-----END RSA PRIVATE KEY-----",
+    "operation": {
+        "id": "6a8c72fd-c6d7-42c0-b0e7-dad158eece4d",
+        "resourceName": "prospectforge-key",
+        "resourceType": "KeyPair",
+        "createdAt": "2025-09-17T18:24:44.188000-03:00",
+        "location": {
+            "availabilityZone": "all",
+            "regionName": "us-east-1"
+        },
+        "isTerminal": true,
+        "operationType": "CreateKeyPair",
+        "status": "Succeeded",
+        "statusChangedAt": "2025-09-17T18:24:44.364000-03:00"
+    }
+}

@@ -1,0 +1,51 @@
+# ProspectForge Database Environment Variables
+# Copy this file to .env and update with your actual credentials
+
+# Database Configuration
+DB_USER=prospectforge_app
+DB_PASSWORD=PF_App_2024!Secure
+DB_READONLY_USER=prospectforge_readonly
+DB_READONLY_PASSWORD=PF_Read_2024!Analytics
+DB_ADMIN_PASSWORD=ADMIN_PASSWORD_HERE
+
+# Database Connection Details
+DB_HOST=ls-f7ecc882922b5e88a3d2cfbf08a1ae9abe9ca9d6.cob80qiyucmz.us-east-1.rds.amazonaws.com
+DB_PORT=5432
+DB_NAME=prospectforge
+
+# SSL Configuration (Production)
+DB_SSL_CA=
+DB_SSL_CERT=
+DB_SSL_KEY=
+
+# Application Configuration
+NODE_ENV=development
+PORT=3000
+
+# Logging
+LOG_LEVEL=info
+LOG_DATABASE_QUERIES=true
+
+# Connection Pool Settings
+DB_POOL_MAX=20
+DB_POOL_MIN=2
+DB_POOL_IDLE_TIMEOUT=30000
+DB_POOL_CONNECTION_TIMEOUT=5000
+
+# Security
+DB_QUERY_TIMEOUT=30000
+DB_STATEMENT_TIMEOUT=30000
+
+# Backup Configuration
+BACKUP_S3_BUCKET=prospectforge-backups
+BACKUP_RETENTION_DAYS=90
+AWS_REGION=us-east-1
+
+# Monitoring
+HEALTH_CHECK_INTERVAL=60000
+DATABASE_MONITORING_ENABLED=true
+
+# Feature Flags
+ENABLE_AUDIT_LOGGING=true
+ENABLE_QUERY_LOGGING=false
+ENABLE_READONLY_REPLICA=true

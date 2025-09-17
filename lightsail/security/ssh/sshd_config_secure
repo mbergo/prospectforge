@@ -1,0 +1,59 @@
+# Hardened SSH Configuration for ProspectForge
+# Replace /etc/ssh/sshd_config with this file
+
+# Protocol and Port
+Protocol 2
+Port 22
+
+# Authentication
+PermitRootLogin no
+PasswordAuthentication no
+PubkeyAuthentication yes
+AuthorizedKeysFile .ssh/authorized_keys
+ChallengeResponseAuthentication no
+UsePAM yes
+
+# Host key algorithms (strongest first)
+HostKeyAlgorithms ssh-ed25519,rsa-sha2-512,rsa-sha2-256
+
+# Key exchange algorithms
+KexAlgorithms curve25519-sha256@libssh.org,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512
+
+# Encryption ciphers (strongest)
+Ciphers chacha20-poly1305@openssh.com,aes256-gcm@openssh.com,aes128-gcm@openssh.com,aes256-ctr,aes192-ctr,aes128-ctr
+
+# MAC algorithms
+MACs hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha2-256,hmac-sha2-512
+
+# Connection limits
+MaxAuthTries 3
+MaxSessions 2
+MaxStartups 2:30:10
+
+# Login grace time (disconnect if no successful auth)
+LoginGraceTime 30
+
+# Client alive settings (detect dead connections)
+ClientAliveInterval 300
+ClientAliveCountMax 2
+
+# Disable dangerous features
+PermitEmptyPasswords no
+PermitUserEnvironment no
+AllowAgentForwarding no
+AllowTcpForwarding no
+X11Forwarding no
+PrintMotd no
+
+# Logging
+SyslogFacility AUTH
+LogLevel VERBOSE
+
+# Banner (warning message)
+Banner /etc/ssh/ssh_banner
+
+# Only allow specific users (uncomment and modify)
+# AllowUsers ubuntu deploy
+
+# Subsystem for SFTP (if needed)
+Subsystem sftp /usr/lib/openssh/sftp-server -l INFO

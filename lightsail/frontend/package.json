@@ -1,0 +1,41 @@
+{
+  "name": "prospectforge-frontend",
+  "version": "1.0.0",
+  "description": "ProspectForge frontend optimized for production",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "optimize:images": "node scripts/optimize-images.js",
+    "bundle:analyze": "vite-bundle-visualizer",
+    "lighthouse": "lighthouse https://pf.wfservices.dev --output html --output-path ./reports/lighthouse.html",
+    "pwa:generate": "node scripts/generate-pwa.js",
+    "critical": "critical ../../index.html --base ../../ --inline --minify > dist/index.html",
+    "build:prod": "npm run optimize:images && npm run build && npm run pwa:generate && npm run critical"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-legacy": "^5.2.0",
+    "critical": "^6.0.0",
+    "lighthouse": "^11.4.0",
+    "sharp": "^0.33.1",
+    "terser": "^5.26.0",
+    "vite": "^5.0.10",
+    "vite-bundle-visualizer": "^1.0.1",
+    "vite-plugin-compression": "^0.5.1",
+    "vite-plugin-html": "^3.2.1",
+    "vite-plugin-imagemin": "^0.6.1",
+    "vite-plugin-pwa": "^0.17.4",
+    "workbox-precaching": "^7.0.0",
+    "workbox-routing": "^7.0.0",
+    "workbox-strategies": "^7.0.0"
+  },
+  "dependencies": {
+    "@sentry/browser": "^7.91.0",
+    "@vercel/analytics": "^1.1.1",
+    "gtag": "^1.0.1",
+    "lazysizes": "^5.3.2",
+    "quicklink": "^2.3.0",
+    "web-vitals": "^3.5.1"
+  }
+}

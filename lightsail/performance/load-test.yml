@@ -1,0 +1,124 @@
+# Artillery Load Testing Configuration for ProspectForge
+config:
+  target: 'http://localhost:3000'
+  phases:
+    # Warm-up phase
+    - duration: 60
+      arrivalRate: 1
+      name: "Warm up"
+
+    # Gradual load increase
+    - duration: 120
+      arrivalRate: 5
+      name: "Gradual load increase"
+
+    # Sustained load
+    - duration: 300
+      arrivalRate: 10
+      name: "Sustained load"
+
+    # Peak load
+    - duration: 120
+      arrivalRate: 20
+      name: "Peak load"
+
+    # Spike test
+    - duration: 60
+      arrivalRate: 50
+      name: "Spike test"
+
+  # Global request settings
+  defaults:
+    headers:
+      User-Agent: 'Artillery Load Test'
+
+  # Performance metrics collection
+  plugins:
+    metrics-by-endpoint:
+      useOnlyRequestNames: true
+
+# Test scenarios
+scenarios:
+  # Static page loading
+  - name: "Static Page Load Test"
+    weight: 40
+    flow:
+      - get:
+          url: "/"
+          name: "Homepage"
+      - think: 2
+      - get:
+          url: "/problems.html"
+          name: "Problems page"
+      - think: 3
+      - get:
+          url: "/mission.html"
+          name: "Mission page"
+
+  # Asset loading simulation
+  - name: "Asset Load Test"
+    weight: 30
+    flow:
+      - get:
+          url: "/css/style.css"
+          name: "Main CSS"
+      - get:
+          url: "/js/main.js"
+          name: "Main JS"
+      - get:
+          url: "/js/waitlist.js"
+          name: "Waitlist JS"
+
+  # API endpoint testing
+  - name: "API Performance Test"
+    weight: 20
+    flow:
+      - get:
+          url: "/health"
+          name: "Health check"
+      - think: 1
+      - get:
+          url: "/api/metrics"
+          name: "Metrics API"
+
+  # Form submission simulation
+  - name: "Form Submission Test"
+    weight: 10
+    flow:
+      - post:
+          url: "/api/student-applications"
+          name: "Student application"
+          json:
+            firstName: "{{ $randomString() }}"
+            lastName: "{{ $randomString() }}"
+            email: "{{ $randomString() }}@example.com"
+            phone: "555-{{ $randomInt(1000, 9999) }}"
+            university: "Test University"
+            graduationYear: "{{ $randomInt(2020, 2025) }}"
+            major: "Computer Science"
+            currentSituation: "unemployed"
+            careerGoals: "Software development"
+            timeCommitment: "full-time"
+            learningStyle: "hands-on"
+      - think: 5
+      - post:
+          url: "/api/mentor-applications"
+          name: "Mentor application"
+          json:
+            firstName: "{{ $randomString() }}"
+            lastName: "{{ $randomString() }}"
+            email: "{{ $randomString() }}@example.com"
+            phone: "555-{{ $randomInt(1000, 9999) }}"
+            company: "Test Company"
+            position: "CEO"
+            experience: "{{ $randomInt(5, 20) }}"
+            problems: "Need help with marketing"
+            timeCommitment: "part-time"
+
+# Performance expectations
+expectations:
+  - http.response_time.p95: 2000  # 95th percentile should be under 2 seconds
+  - http.response_time.p99: 5000  # 99th percentile should be under 5 seconds
+  - http.codes.200: 95            # 95% of requests should return 200
+  - http.codes.4xx: 2             # Less than 2% 4xx errors
+  - http.codes.5xx: 1             # Less than 1% 5xx errors

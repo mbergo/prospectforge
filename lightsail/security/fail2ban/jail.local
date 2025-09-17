@@ -1,0 +1,82 @@
+# Advanced Fail2Ban Configuration for ProspectForge
+# Place in: /etc/fail2ban/jail.local
+
+[DEFAULT]
+# Ban time: 1 hour for first offense, exponential backoff
+bantime = 3600
+bantime.increment = true
+bantime.factor = 2
+bantime.maxtime = 604800
+
+# Find time window: 10 minutes
+findtime = 600
+
+# Max retry attempts before ban
+maxretry = 3
+
+# Backend for file monitoring
+backend = systemd
+
+# Default action: ban + email notification
+action = %(action_mwl)s
+
+# Email settings for alerts
+destemail = admin@wfservices.dev
+sender = fail2ban@pf.wfservices.dev
+mta = sendmail
+
+[sshd]
+enabled = true
+port = ssh
+filter = sshd
+logpath = /var/log/auth.log
+maxretry = 3
+bantime = 1800
+findtime = 300
+
+[nginx-http-auth]
+enabled = true
+filter = nginx-http-auth
+port = http,https
+logpath = /var/log/nginx/error.log
+maxretry = 3
+
+[nginx-limit-req]
+enabled = true
+filter = nginx-limit-req
+port = http,https
+logpath = /var/log/nginx/error.log
+maxretry = 5
+bantime = 600
+
+[nginx-badbots]
+enabled = true
+filter = nginx-badbots
+port = http,https
+logpath = /var/log/nginx/access.log
+maxretry = 2
+bantime = 86400
+
+[nginx-noscript]
+enabled = true
+filter = nginx-noscript
+port = http,https
+logpath = /var/log/nginx/access.log
+maxretry = 3
+
+[nginx-noproxy]
+enabled = true
+filter = nginx-noproxy
+port = http,https
+logpath = /var/log/nginx/access.log
+maxretry = 2
+
+[recidive]
+# Ban repeat offenders for longer
+enabled = true
+filter = recidive
+logpath = /var/log/fail2ban.log
+action = %(action_mwl)s
+bantime = 604800
+findtime = 86400
+maxretry = 3

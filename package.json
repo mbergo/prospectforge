@@ -1,0 +1,15 @@
+{
+  "name": "prospectforge",
+  "version": "1.0.0",
+  "description": "ProspectForge Mentorship Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "20.x"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

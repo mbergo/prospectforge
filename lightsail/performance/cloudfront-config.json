@@ -1,0 +1,159 @@
+{
+  "CallerReference": "prospectforge-cloudfront-distribution",
+  "Comment": "ProspectForge CDN distribution for performance optimization",
+  "DefaultCacheBehavior": {
+    "TargetOriginId": "prospectforge-lightsail-origin",
+    "ViewerProtocolPolicy": "redirect-to-https",
+    "MinTTL": 0,
+    "DefaultTTL": 86400,
+    "MaxTTL": 31536000,
+    "Compress": true,
+    "ForwardedValues": {
+      "QueryString": false,
+      "Cookies": {
+        "Forward": "none"
+      },
+      "Headers": [
+        "Origin",
+        "Access-Control-Request-Headers",
+        "Access-Control-Request-Method"
+      ]
+    },
+    "TrustedSigners": {
+      "Enabled": false
+    }
+  },
+  "CacheBehaviors": [
+    {
+      "PathPattern": "/api/*",
+      "TargetOriginId": "prospectforge-lightsail-origin",
+      "ViewerProtocolPolicy": "https-only",
+      "MinTTL": 0,
+      "DefaultTTL": 0,
+      "MaxTTL": 0,
+      "Compress": true,
+      "ForwardedValues": {
+        "QueryString": true,
+        "Cookies": {
+          "Forward": "all"
+        },
+        "Headers": [
+          "*"
+        ]
+      }
+    },
+    {
+      "PathPattern": "*.css",
+      "TargetOriginId": "prospectforge-lightsail-origin",
+      "ViewerProtocolPolicy": "redirect-to-https",
+      "MinTTL": 31536000,
+      "DefaultTTL": 31536000,
+      "MaxTTL": 31536000,
+      "Compress": true,
+      "ForwardedValues": {
+        "QueryString": false,
+        "Cookies": {
+          "Forward": "none"
+        }
+      }
+    },
+    {
+      "PathPattern": "*.js",
+      "TargetOriginId": "prospectforge-lightsail-origin",
+      "ViewerProtocolPolicy": "redirect-to-https",
+      "MinTTL": 31536000,
+      "DefaultTTL": 31536000,
+      "MaxTTL": 31536000,
+      "Compress": true,
+      "ForwardedValues": {
+        "QueryString": false,
+        "Cookies": {
+          "Forward": "none"
+        }
+      }
+    },
+    {
+      "PathPattern": "*.png",
+      "TargetOriginId": "prospectforge-lightsail-origin",
+      "ViewerProtocolPolicy": "redirect-to-https",
+      "MinTTL": 31536000,
+      "DefaultTTL": 31536000,
+      "MaxTTL": 31536000,
+      "Compress": false,
+      "ForwardedValues": {
+        "QueryString": false,
+        "Cookies": {
+          "Forward": "none"
+        }
+      }
+    },
+    {
+      "PathPattern": "*.jpg",
+      "TargetOriginId": "prospectforge-lightsail-origin",
+      "ViewerProtocolPolicy": "redirect-to-https",
+      "MinTTL": 31536000,
+      "DefaultTTL": 31536000,
+      "MaxTTL": 31536000,
+      "Compress": false,
+      "ForwardedValues": {
+        "QueryString": false,
+        "Cookies": {
+          "Forward": "none"
+        }
+      }
+    },
+    {
+      "PathPattern": "*.woff*",
+      "TargetOriginId": "prospectforge-lightsail-origin",
+      "ViewerProtocolPolicy": "redirect-to-https",
+      "MinTTL": 31536000,
+      "DefaultTTL": 31536000,
+      "MaxTTL": 31536000,
+      "Compress": true,
+      "ForwardedValues": {
+        "QueryString": false,
+        "Cookies": {
+          "Forward": "none"
+        },
+        "Headers": [
+          "Origin",
+          "Access-Control-Request-Headers",
+          "Access-Control-Request-Method"
+        ]
+      }
+    }
+  ],
+  "Origins": [
+    {
+      "Id": "prospectforge-lightsail-origin",
+      "DomainName": "3.233.166.164",
+      "CustomOriginConfig": {
+        "HTTPPort": 80,
+        "HTTPSPort": 443,
+        "OriginProtocolPolicy": "https-only",
+        "OriginSslProtocols": [
+          "TLSv1.2"
+        ]
+      }
+    }
+  ],
+  "Enabled": true,
+  "PriceClass": "PriceClass_100",
+  "HttpVersion": "http2",
+  "IsIPV6Enabled": true,
+  "WebACLId": "",
+  "CustomErrorResponses": [
+    {
+      "ErrorCode": 404,
+      "ResponsePagePath": "/index.html",
+      "ResponseCode": "200",
+      "ErrorCachingMinTTL": 300
+    },
+    {
+      "ErrorCode": 403,
+      "ResponsePagePath": "/index.html",
+      "ResponseCode": "200",
+      "ErrorCachingMinTTL": 300
+    }
+  ]
+}

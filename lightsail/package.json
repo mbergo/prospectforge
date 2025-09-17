@@ -1,0 +1,72 @@
+{
+  "name": "prospectforge-lightsail-deployment",
+  "version": "1.0.0",
+  "description": "AWS Lightsail deployment automation for ProspectForge",
+  "scripts": {
+    "deploy": "./deploy.sh",
+    "setup-security": "./security.sh",
+    "setup-ssl": "./ssl-setup.sh",
+    "setup-monitoring": "./monitoring.sh",
+    "setup-systemd": "./systemd-services.sh",
+    "health-check": "/usr/local/bin/prospectforge-health",
+    "security-status": "/usr/local/bin/prospectforge-security-status",
+    "view-logs": "/usr/local/bin/prospectforge-logs",
+    "performance": "/usr/local/bin/prospectforge-perf"
+  },
+  "keywords": [
+    "aws",
+    "lightsail",
+    "deployment",
+    "devops",
+    "automation",
+    "nginx",
+    "pm2",
+    "ssl",
+    "monitoring",
+    "security"
+  ],
+  "author": "ProspectForge Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mbergo/website.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "deployment": {
+    "platform": "AWS Lightsail",
+    "os": "Ubuntu 22.04",
+    "architecture": "x64",
+    "minimum_requirements": {
+      "ram": "1GB",
+      "storage": "20GB",
+      "cpu": "1 vCPU"
+    },
+    "recommended_requirements": {
+      "ram": "2GB",
+      "storage": "40GB",
+      "cpu": "2 vCPU"
+    }
+  },
+  "services": {
+    "web_server": "Nginx",
+    "process_manager": "PM2",
+    "database": "MongoDB (external)",
+    "ssl": "Let's Encrypt",
+    "firewall": "UFW",
+    "intrusion_prevention": "Fail2ban",
+    "monitoring": "Custom scripts",
+    "antivirus": "ClamAV"
+  },
+  "features": {
+    "automated_deployment": true,
+    "ssl_automation": true,
+    "security_hardening": true,
+    "monitoring_alerting": true,
+    "backup_automation": true,
+    "log_management": true,
+    "performance_optimization": true,
+    "incident_response": true
+  }
+}
