@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+  # Frontend Web Server
+  web:
+    build: .
+    ports:
+      - "80:80"
+    environment:
+      - API_URL=http://api:3000
+    depends_on:
+      - api
+      - db
+
+  # Backend API (Node.js Express)
+  api:
+    build: ./api-simple
+    ports:
+      - "3000:3000"
+    environment:
+      - DATABASE_URL=mongodb://db:27017/prospectforge
+      - NODE_ENV=production
+    depends_on:
+      - db
+
+  # MongoDB Database (simpler than Cosmos DB for demo)
+  db:
+    image: mongo:latest
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    environment:
+      - MONGO_INITDB_DATABASE=prospectforge
+
+volumes:
+  mongo_data:

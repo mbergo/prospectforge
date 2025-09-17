@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Student Waitlist - ProspectForge</title>
+    <meta name="description" content="Join the ProspectForge student waitlist and be among the first to access our mentorship platform connecting graduates with successful entrepreneurs.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/waitlist.css">
+<script src="/js/config.js"></script>
+</head>
+<body>
+    <!-- Fixed Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <a href="index.html"><h1 class="logo">ProspectForge</h1></a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#how-it-works">How It Works</a></li>
+                <li><a href="index.html#for-students">For Students</a></li>
+                <li><a href="index.html#for-mentors">For Mentors</a></li>
+                <li><a href="index.html#success-stories">Success Stories</a></li>
+                <li><a href="problems.html">Problem Examples</a></li>
+                <li><a href="mission.html">Our Mission</a></li>
+            </ul>
+            <button class="cta-button" onclick="scrollToForm()">Join Waitlist</button>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="waitlist-hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="launch-badge">🚀 Launching October 2025</div>
+                <h1>Join the Student Waitlist</h1>
+                <p>Be among the first 30 students to access our exclusive network of successful entrepreneurs. Transform your career while earning $70-85K annually.</p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">First 30</div>
+                        <div class="stat-text">Students get priority access</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">$70-85K</div>
+                        <div class="stat-text">Annual compensation while learning</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">6 months</div>
+                        <div class="stat-text">To career transformation</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What You Get Section -->
+    <section class="benefits-preview">
+        <div class="container">
+            <h2>What You Get as a Priority Student</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>Exclusive Matching</h3>
+                    <p>First access to our curated network of 200+ successful entrepreneurs across industries</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">💰</div>
+                    <h3>Guaranteed Compensation</h3>
+                    <p>Earn $70-85K annually while building real business skills - no unpaid internships</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🤖</div>
+                    <h3>AI-First Training</h3>
+                    <p>Master cutting-edge AI tools with expert guidance and build an extensive project portfolio</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🌐</div>
+                    <h3>Lifetime Network Access</h3>
+                    <p>Build relationships at 22 that others don't get until 35 - compound your network early</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">📈</div>
+                    <h3>Career Acceleration</h3>
+                    <p>Skip traditional entry-level positions and start solving real business problems from day one</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🔒</div>
+                    <h3>Economic Security</h3>
+                    <p>Build recession-proof skills and multiple income streams in an AI-driven economy</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Waitlist Form Section -->
+    <section class="waitlist-form-section" id="waitlist-form">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2>Secure Your Spot</h2>
+                    <p>Join the waitlist for October 2025 launch. No commitment required - just priority access when we open applications.</p>
+                </div>
+                
+                <form id="student-waitlist-form" class="waitlist-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="first-name">First Name *</label>
+                            <input type="text" id="first-name" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="last-name">Last Name *</label>
+                            <input type="text" id="last-name" name="lastName" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="university">University/College *</label>
+                            <input type="text" id="university" name="university" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="graduation-year">Graduation Year *</label>
+                            <select id="graduation-year" name="graduationYear" required>
+                                <option value="">Select Year</option>
+                                <option value="2024">2024</option>
+                                <option value="2025">2025</option>
+                                <option value="2026">2026</option>
+                                <option value="2027">2027</option>
+                                <option value="2028">2028</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="major">Major/Field of Study</label>
+                        <input type="text" id="major" name="major" placeholder="e.g., Computer Science, Business, Liberal Arts">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="current-status">Current Status *</label>
+                        <select id="current-status" name="currentStatus" required>
+                            <option value="">Select Status</option>
+                            <option value="current-student">Current Student</option>
+                            <option value="recent-graduate">Recent Graduate (0-2 years)</option>
+                            <option value="job-searching">Actively Job Searching</option>
+                            <option value="underemployed">Currently Underemployed</option>
+                            <option value="career-change">Looking for Career Change</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="interests">What types of business problems interest you most? *</label>
+                        <textarea id="interests" name="interests" placeholder="e.g., AI automation, market research, digital marketing, operations optimization..." required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="experience">Relevant Experience (if any)</label>
+                        <textarea id="experience" name="experience" placeholder="Internships, projects, freelance work, volunteer experience, etc."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="goals">Career Goals</label>
+                        <textarea id="goals" name="goals" placeholder="Where do you see yourself in 2-3 years? What impact do you want to make?"></textarea>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="updates" name="updates" checked>
+                            <span class="checkmark"></span>
+                            Send me updates about ProspectForge launch and opportunities
+                        </label>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <span class="checkmark"></span>
+                            I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-large">
+                        <span class="btn-text">Join Waitlist</span>
+                        <span class="btn-loading" style="display: none;">
+                            <i class="fas fa-spinner fa-spin"></i> Processing...
+                        </span>
+                    </button>
+                </form>
+                
+                <div id="success-message" class="success-message" style="display: none;">
+                    <div class="success-icon">✅</div>
+                    <h3>Welcome to ProspectForge!</h3>
+                    <p>You're now on our priority waitlist. We'll contact you with next steps as we approach our October 2025 launch.</p>
+                    <p><strong>What's Next:</strong></p>
+                    <ul>
+                        <li>You'll receive a confirmation email shortly</li>
+                        <li>We'll send periodic updates on our progress</li>
+                        <li>Priority students will be contacted first for interviews</li>
+                        <li>Launch timeline and additional details coming soon</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h4>When does the program start?</h4>
+                    <p>We're launching in October 2025. The first 30 students will begin their mentorship matches immediately upon launch.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Is there any cost to join?</h4>
+                    <p>No, ProspectForge is free for students. You earn money while learning - we take care of all program costs through our entrepreneur network.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>What if I have no relevant experience?</h4>
+                    <p>Perfect! We're looking for fresh perspectives and problem-solving ability, not existing expertise. Many of our most successful matches are students with zero industry experience.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>How are students matched with mentors?</h4>
+                    <p>Our matching process considers your interests, career goals, learning style, and the specific business challenges our entrepreneur mentors need help solving.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Can I join the waitlist if I'm still in school?</h4>
+                    <p>Absolutely! We welcome current students, especially those in their final year or planning to graduate by 2025-2027.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>What's the time commitment?</h4>
+                    <p>This is designed as a full-time opportunity with structured mentorship sessions, real project work, and skill development time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section class="feedback-section">
+        <div class="container">
+            <div class="feedback-content">
+                <h2>Help Us Build Something Amazing</h2>
+                <p>Your feedback helps us create the best possible experience for students and mentors. Share your thoughts, suggestions, or questions.</p>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSctsFrkTllzbMqoyrl8f7m3Qu9eIRo6w3-cl3UNHiGDAlX2Dw/viewform?usp=dialog" target="_blank" class="btn btn-primary">
+                    <i class="fas fa-comment-dots"></i> Share Your Feedback
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>ProspectForge</h4>
+                    <p>Democratizing access to entrepreneurial networks. Bridge the gap between talented graduates and successful entrepreneurs.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>For Students</h4>
+                    <ul>
+                        <li><a href="index.html#how-it-works">How It Works</a></li>
+                        <li><a href="index.html#for-students">Benefits</a></li>
+                        <li><a href="index.html#success-stories">Success Stories</a></li>
+                        <li><a href="student-waitlist.html">Join Waitlist</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>For Mentors</h4>
+                    <ul>
+                        <li><a href="index.html#for-mentors">Why Mentor</a></li>
+                        <li><a href="index.html#for-mentors">Benefits</a></li>
+                        <li><a href="mentor-waitlist.html">Become a Mentor</a></li>
+                        <li><a href="#">Mentor Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="problems.html">Problem Examples</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ProspectForge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/waitlist.js"></script>
+</body>
+</html>

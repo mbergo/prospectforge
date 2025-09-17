@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProspectForge - Democratizing Access to Entrepreneurial Networks</title>
+    <meta name="description" content="Bridge talented graduates who can't find work with entrepreneurs who need help solving business problems. From struggling graduate to $70K+ generalist.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+<script src="/js/config.js"></script>
+</head>
+<body>
+    <!-- Fixed Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1 class="logo">ProspectForge</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#for-students">For Students</a></li>
+                <li><a href="#for-mentors">For Mentors</a></li>
+                <li><a href="#success-stories">Success Stories</a></li>
+                <li><a href="problems.html">Problem Examples</a></li>
+                <li><a href="mission.html">Our Mission</a></li>
+            </ul>
+            <button class="cta-button" id="join-waitlist-nav">Join Waitlist</button>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="launch-badge">🚀 Launching October 2025</div>
+                
+                <h1 class="hero-title">Your Degree Isn't Worthless.<br>The System Is Broken.</h1>
+                <p class="hero-subtitle">While 58% of graduates can't find work, entrepreneurs desperately need smart people who can solve problems. We're the bridge.</p>
+                
+                <div class="hero-value-props">
+                    <div class="value-prop">
+                        <div class="value-icon">💰</div>
+                        <h3>Get Paid to Learn</h3>
+                        <p>Earn while gaining real business skills</p>
+                    </div>
+                    <div class="value-prop">
+                        <div class="value-icon">🧩</div>
+                        <h3>Solve Real Business Problems</h3>
+                        <p>Use AI tools to tackle challenges that have stumped teams for months</p>
+                    </div>
+                    <div class="value-prop">
+                        <div class="value-icon">🌐</div>
+                        <h3>Direct Access to Entrepreneur Networks</h3>
+                        <p>Connect with successful owners</p>
+                    </div>
+                    <div class="value-prop">
+                        <div class="value-icon">⚡</div>
+                        <h3>Skip the Line</h3>
+                        <p>Build relationships at 22, not 32</p>
+                    </div>
+                </div>
+
+                <div class="hero-proof-points">
+                    <div class="proof-point">
+                        <div class="proof-number">Entrepreneurs</div>
+                        <div class="proof-text">desperately need help solving problems</div>
+                    </div>
+                    <div class="proof-point">
+                        <div class="proof-number">6 months</div>
+                        <div class="proof-text">to career transformation</div>
+                    </div>
+                </div>
+
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" id="join-student-hero">
+                        <div class="btn-title">Join the Waitlist</div>
+                        <div class="btn-subtitle">First 30 students get priority</div>
+                    </button>
+                    <button class="btn btn-hero-mentor" id="become-mentor-hero">
+                        <div class="btn-title">Join the Mentor Waitlist</div>
+                        <div class="btn-subtitle">Help shape the next generation</div>
+                    </button>
+                </div>
+
+                <div class="hero-feedback">
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSctsFrkTllzbMqoyrl8f7m3Qu9eIRo6w3-cl3UNHiGDAlX2Dw/viewform?usp=dialog" target="_blank" class="feedback-link">
+                        <i class="fas fa-comment-dots"></i> Help us improve - share your thoughts
+                    </a>
+                </div>
+
+                <div class="hero-guarantees">
+                    <span>🔒 Fair compensation</span>
+                    <span>✅ No unpaid internships</span>
+                    <span>🤝 Real mentorship relationships</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Comparison Section -->
+    <section class="comparison-section">
+        <div class="container">
+            <div class="comparison-content">
+                <div class="path-comparison">
+                    <div class="traditional-path">
+                        <h3>The Broken Traditional Path</h3>
+                        <div class="path-flow">
+                            <div class="path-step">
+                                <div class="step-icon">🎓</div>
+                                <div class="step-content">
+                                    <div class="step-title">Graduate with debt</div>
+                                    <div class="step-detail">$38,375 average debt</div>
+                                </div>
+                            </div>
+                            <div class="path-arrow">→</div>
+                            <div class="path-step">
+                                <div class="step-icon">📝</div>
+                                <div class="step-content">
+                                    <div class="step-title">Apply to jobs</div>
+                                    <div class="step-detail">58% can't find work</div>
+                                </div>
+                            </div>
+                            <div class="path-arrow">→</div>
+                            <div class="path-step">
+                                <div class="step-icon">❌</div>
+                                <div class="step-content">
+                                    <div class="step-title">Get rejected</div>
+                                    <div class="step-detail">No experience, stuck in cycle</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="vs-divider">VS</div>
+                    
+                    <div class="prospectforge-path">
+                        <h3>The ProspectForge Path</h3>
+                        <div class="path-flow">
+                            <div class="path-step">
+                                <div class="step-icon">🤝</div>
+                                <div class="step-content">
+                                    <div class="step-title">Get matched</div>
+                                    <div class="step-detail">With entrepreneur mentor</div>
+                                </div>
+                            </div>
+                            <div class="path-arrow">→</div>
+                            <div class="path-step">
+                                <div class="step-icon">💼</div>
+                                <div class="step-content">
+                                    <div class="step-title">Solve problems</div>
+                                    <div class="step-detail">Get paid $70-85K</div>
+                                </div>
+                            </div>
+                            <div class="path-arrow">→</div>
+                            <div class="path-step">
+                                <div class="step-icon">🚀</div>
+                                <div class="step-content">
+                                    <div class="step-title">Launch career</div>
+                                    <div class="step-detail">With elite network access for life</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem-section" id="problem">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Crisis Facing Our Generation</h2>
+                <p>Traditional career paths are broken. Degrees don't guarantee jobs. AI is eliminating entry-level positions while creating new opportunities for adaptive problem-solvers.</p>
+            </div>
+            
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-stat">58%</div>
+                    <div class="problem-text">of graduates can't find full-time work</div>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-stat">$38,375</div>
+                    <div class="problem-text">average student debt</div>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-stat">4.3M</div>
+                    <div class="problem-text">young people are NEETs (Not in Education, Employment, or Training)</div>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-stat">Same</div>
+                    <div class="problem-text">unemployment rate for Gen Z men with and without degrees</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Solution Section -->
+    <section class="solution-section" id="solution">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Generalist Opportunity</h2>
+                <p>Smart generalists who can tackle problems across domains—leveraging AI alongside critical thinking—become indispensable to growing businesses.</p>
+            </div>
+            
+            <div class="solution-grid">
+                <div class="solution-card">
+                    <div class="solution-icon">🎓</div>
+                    <h3>For Students</h3>
+                    <ul>
+                        <li>$70-85K compensation while learning</li>
+                        <li>Real skills on actual business problems</li>
+                        <li>Network of successful entrepreneurs</li>
+                        <li>Career acceleration through relationships</li>
+                    </ul>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">🚀</div>
+                    <h3>For Entrepreneurs</h3>
+                    <ul>
+                        <li>AI-native talent with fresh perspectives</li>
+                        <li>Cost-effective problem solving</li>
+                        <li>Modern tithing: Give back 10% of your time, not just income</li>
+                        <li>Create systemic change by bypassing broken hiring systems</li>
+                        <li>Early access to top emerging talent</li>
+                    </ul>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">🤖</div>
+                    <h3>The Generalist Advantage</h3>
+                    <ul>
+                        <li>AI as your copilot and force multiplier</li>
+                        <li>No expert bias limiting creative solutions</li>
+                        <li>Rapid learning across multiple domains</li>
+                        <li>Adaptability in changing job market</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>How ProspectForge Works</h2>
+                <p>A structured 6-12 month journey from struggling graduate to skilled generalist, earning while you learn through real business challenges.</p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Apply & Match</h3>
+                        <p>Complete our assessment and get matched with entrepreneurs whose problems align with your interests and strengths.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Learn & Earn</h3>
+                        <p>Work on real business problems with weekly mentorship sessions. Earn $70-85K annually while building valuable skills.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Build & Connect</h3>
+                        <p>Develop a portfolio of solved problems and build relationships with a network of successful entrepreneurs.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Launch & Succeed</h3>
+                        <p>Transition to your next opportunity with proven skills, valuable connections, and ongoing support from your network.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Story Section -->
+    <section class="success-story" id="success-stories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Proof This Works: Owen's Story</h2>
+                <p>How one student went from zero coding experience to solving a $25,000 business problem in under a month</p>
+            </div>
+            
+            <div class="story-content">
+                <div class="story-narrative">
+                    <div class="story-text">
+                        <p><strong>The Challenge:</strong> A growing e-commerce company faced a $25,000 compliance problem that threatened their expansion into new markets. Industry experts said it would take months and expensive consultants to solve.</p>
+                        
+                        <p><strong>The Solution:</strong> Owen, a recent graduate with no prior coding experience, identified the core issue in his first week. Using AI tools and fresh perspective, he developed an automated solution that not only solved the compliance problem but improved their entire data processing workflow.</p>
+                        
+                        <p><strong>The Result:</strong> Owen saved the company $25,000 and 3 months of delays. He secured a full-time offer with a $75,000 starting salary and built valuable connections in the entrepreneurial network.</p>
+                        
+                        <p><strong>Today:</strong> Owen now works as a generalist, tackling diverse challenges across multiple industries. He receives ongoing mentor support through quarterly strategy sessions and has access to his mentor network for guidance on complex problems. His portfolio includes AI automation, market research, and process optimization projects - making him invaluable in an AI-driven economy.</p>
+                    </div>
+                </div>
+                
+                <div class="story-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-number">1</div>
+                        <div class="timeline-content">
+                            <h4>The Problem</h4>
+                            <p>$25K compliance bottleneck</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-number">2</div>
+                        <div class="timeline-content">
+                            <h4>The Challenge</h4>
+                            <p>Experts said "impossible"</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-number">3</div>
+                        <div class="timeline-content">
+                            <h4>The Solution</h4>
+                            <p>Owen's fresh approach</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-number">4</div>
+                        <div class="timeline-content">
+                            <h4>The Result</h4>
+                            <p>$75K salary + network</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Benefits Section -->
+    <section class="student-benefits" id="for-students">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Students Choose ProspectForge</h2>
+            </div>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3>Guaranteed Compensation</h3>
+                    <p>Earn $70-85K annually while learning - no unpaid internships or spec work</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🚀</div>
+                    <h3>Career Acceleration</h3>
+                    <p>Build relationships at 22 that others don't get until 35 - compound your network early</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌐</div>
+                    <h3>Network Access</h3>
+                    <p>Direct connections to their entire entrepreneurial network across industries</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>Real Skills</h3>
+                    <p>Learn by solving actual business problems, not theoretical coursework</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🤖</div>
+                    <h3>AI Mastery</h3>
+                    <p>Master cutting-edge AI tools as your copilot and competitive advantage. Build a real and extensive project catalogue for your resume while becoming essential in an AI-driven workforce where generalists who can leverage technology will be in highest demand.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔒</div>
+                    <h3>Economic Security</h3>
+                    <p>Build multiple income streams and recession-proof skills</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mentor Benefits Section -->
+    <section class="mentor-benefits" id="for-mentors">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Entrepreneurs Become Mentors</h2>
+                <p>Modern tithing - give back 10% of your time instead of just income. Create systemic change by building direct pathways from talent to opportunity, bypassing broken traditional hiring systems while solving your business challenges.</p>
+            </div>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>Solve Real Problems</h3>
+                    <p>Get fresh perspectives on bottlenecking issues from AI-native talent</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌱</div>
+                    <h3>Legacy Building</h3>
+                    <p>Shape the next generation of business leaders and entrepreneurs</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔄</div>
+                    <h3>Reverse Mentoring</h3>
+                    <p>Learn from Gen Z about new technologies, trends, and perspectives</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💼</div>
+                    <h3>Future Talent Pipeline</h3>
+                    <p>Help potential new entrepreneurs succeed and avoid the pain you had to go through. Get early access to exceptional talent while shaping the next generation of business leaders.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🤝</div>
+                    <h3>Network Expansion</h3>
+                    <p>Connect with universities and other mentor entrepreneurs</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💡</div>
+                    <h3>Innovation Edge</h3>
+                    <p>Stay ahead of technological and generational changes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="about">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Career?</h2>
+                <p>Join our waitlist for the October 2025 launch. The first 30 students will get exclusive access to our founding entrepreneur network.</p>
+                
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" id="join-student-waitlist">Join Student Waitlist</button>
+                    <button class="btn btn-secondary" id="become-mentor-cta">Become a Mentor</button>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSctsFrkTllzbMqoyrl8f7m3Qu9eIRo6w3-cl3UNHiGDAlX2Dw/viewform?usp=dialog" target="_blank" class="btn btn-feedback">
+                        <i class="fas fa-comment-dots"></i> Share Feedback
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>ProspectForge</h4>
+                    <p>Democratizing access to entrepreneurial networks. Bridge the gap between talented graduates and successful entrepreneurs.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>For Students</h4>
+                    <ul>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#for-students">Benefits</a></li>
+                        <li><a href="#success-stories">Success Stories</a></li>
+                        <li><a href="#" id="student-waitlist-footer">Join Waitlist</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>For Mentors</h4>
+                    <ul>
+                        <li><a href="#for-mentors">Why Mentor</a></li>
+                        <li><a href="#for-mentors">Benefits</a></li>
+                        <li><a href="#" id="mentor-signup-footer">Become a Mentor</a></li>
+                        <li><a href="#">Mentor Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ProspectForge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Waitlist Selection Modal -->
+    <div class="modal" id="waitlist-selection-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Join ProspectForge</h3>
+                <span class="close" data-modal="waitlist-selection-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="selection-options">
+                    <div class="selection-card" id="select-student">
+                        <div class="selection-icon">🎓</div>
+                        <h3>Join as a Student</h3>
+                        <p>Earn $70-85K while learning from successful entrepreneurs and solving real business problems</p>
+                        <div class="selection-benefits">
+                            <div class="benefit">✓ Paid to learn</div>
+                            <div class="benefit">✓ Real work experience</div>
+                            <div class="benefit">✓ Entrepreneur network</div>
+                        </div>
+                    </div>
+                    <div class="selection-card" id="select-mentor">
+                        <div class="selection-icon">🚀</div>
+                        <h3>Become a Mentor</h3>
+                        <p>Modern tithing: Give back 10% of your time while getting fresh AI-native perspectives on your challenges</p>
+                        <div class="selection-benefits">
+                            <div class="benefit">✓ Problems solved</div>
+                            <div class="benefit">✓ Fresh perspectives</div>
+                            <div class="benefit">✓ Legacy building</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Student Signup Modal -->
+    <div class="modal" id="student-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Join the Student Waitlist</h3>
+                <span class="close" data-modal="student-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form id="student-signup">
+                    <div class="form-group">
+                        <label for="student-name">Full Name</label>
+                        <input type="text" id="student-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="student-email">Email Address</label>
+                        <input type="email" id="student-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="student-university">University</label>
+                        <input type="text" id="student-university" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="graduation-year">Graduation Year</label>
+                        <select id="graduation-year" required>
+                            <option value="">Select Year</option>
+                            <option value="2024">2024</option>
+                            <option value="2025">2025</option>
+                            <option value="2026">2026</option>
+                            <option value="2027">2027</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="student-interests">Areas of Interest</label>
+                        <textarea id="student-interests" placeholder="What types of business problems interest you most?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Join Waitlist</button>
+                </form>
+                <div id="student-success" style="display: none;">
+                    <h4>Welcome to ProspectForge!</h4>
+                    <p>You're now on our waitlist. We'll contact you with next steps as we approach our October 2025 launch.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mentor Signup Modal -->
+    <div class="modal" id="mentor-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Become a Mentor</h3>
+                <span class="close" data-modal="mentor-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form id="mentor-signup">
+                    <div class="form-group">
+                        <label for="mentor-name">Full Name</label>
+                        <input type="text" id="mentor-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mentor-email">Email Address</label>
+                        <input type="email" id="mentor-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mentor-company">Company</label>
+                        <input type="text" id="mentor-company" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mentor-industry">Industry</label>
+                        <select id="mentor-industry" required>
+                            <option value="">Select Industry</option>
+                            <option value="technology">Technology</option>
+                            <option value="finance">Finance</option>
+                            <option value="healthcare">Healthcare</option>
+                            <option value="retail">Retail</option>
+                            <option value="manufacturing">Manufacturing</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="experience-level">Years of Experience</label>
+                        <select id="experience-level" required>
+                            <option value="">Select Experience</option>
+                            <option value="5-10">5-10 years</option>
+                            <option value="10-15">10-15 years</option>
+                            <option value="15-20">15-20 years</option>
+                            <option value="20+">20+ years</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mentor-problems">Business Challenges</label>
+                        <textarea id="mentor-problems" placeholder="What business problems could a bright graduate help you solve?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Apply to Mentor</button>
+                </form>
+                <div id="mentor-success" style="display: none;">
+                    <h4>Thank You for Your Interest!</h4>
+                    <p>We've received your application. Our team will review your information and contact you within 5 business days.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

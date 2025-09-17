@@ -1,0 +1,51 @@
+# Render Blueprint for ProspectForge
+# This will deploy:
+# 1. PostgreSQL database
+# 2. Node.js API server
+# 3. Static website
+
+databases:
+  - name: prospectforge-db
+    plan: free
+    databaseName: prospectforge
+    user: prospectforge
+    # PostgreSQL 15
+    version: "15"
+    ipAllowList: [] # Allow all IPs for demo
+
+services:
+  # API Service
+  - type: web
+    name: prospectforge-api
+    runtime: node
+    plan: free
+    buildCommand: cd api-simple && npm install
+    startCommand: cd api-simple && npm start
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: prospectforge-db
+          property: connectionString
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+
+  # Static Site
+  - type: web
+    name: prospectforge-web
+    runtime: static
+    plan: free
+    buildCommand: echo "No build needed for static site"
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: Access-Control-Allow-Origin
+        value: "*"
+    routes:
+      - type: rewrite
+        source: /api/*
+        destination: https://prospectforge-api.onrender.com/*
+    envVars:
+      - key: API_URL
+        value: https://prospectforge-api.onrender.com
